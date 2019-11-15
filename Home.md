@@ -1,4 +1,4 @@
-Welkom op mijn Functional-Programming wiki!
+### Welkom op mijn Functional-Programming wiki!
 
 Rechts zie je de navitgatie staan.
 
